@@ -10,7 +10,8 @@
   },
   "dependencies": {
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "@app/kit": "file:packages/app-kit"
   },
   "devDependencies": {
     "@rsbuild/core": "^1.5.14",

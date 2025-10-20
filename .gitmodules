@@ -1,0 +1,3 @@
+[submodule "packages/app-kit"]
+	path = packages/app-kit
+	url = https://github.com/Sevasit/app-kit.git
