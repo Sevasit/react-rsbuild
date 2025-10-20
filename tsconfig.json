@@ -15,7 +15,10 @@
     "resolveJsonModule": true,
     "allowImportingTsExtensions": true,
     "noUncheckedSideEffectImports": true,
-
+    "paths": {
+      "@app/kit": ["./packages/app-kit/src/index.ts"],
+      "@app/kit/*": ["./packages/app-kit/src/*"]
+    },
     /* type checking */
     "strict": true,
     "noUnusedLocals": true,
